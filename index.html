@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Astroloji Hesabım</title>
+  <style>
+    body { font-family: Arial, sans-serif; background: #111; color: #fff; text-align: center; padding: 20px; }
+    h1 { color: #f5a623; }
+    .planet { width: 100px; margin: 10px; }
+    .zodiac { font-size: 40px; margin: 10px; }
+    .daily { background: #222; padding: 15px; margin-top: 20px; border-radius: 10px; }
+  </style>
+</head>
+<body>
+  <h1>Astroloji Hesabım</h1>
+
+  <h2>Bugünkü Yorum</h2>
+  <div class="daily" id="dailyComment">
+    Burçlar için günlük yorum yükleniyor...
+  </div>
+
+  <h2>Gezegenler</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/c/c7/Mercury_in_true_color.jpg" alt="Merkür" class="planet">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/e/e2/Venus-real_color.jpg" alt="Venüs" class="planet">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Earth_Western_Hemisphere.jpg" alt="Dünya" class="planet">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/0/02/Mars_Viking_1.jpg" alt="Mars" class="planet">
+
+  <h2>Burç Sembolleri</h2>
+  <div class="zodiac">♈ ♉ ♊ ♋ ♌ ♍ ♎ ♏ ♐ ♑ ♒ ♓</div>
+
+  <script>
+    // Günlük yorum JS
+    const comments = [
+      "Bugün kendine odaklan.",
+      "Yeni fırsatlar kapını çalabilir.",
+      "Duygusal olarak dengede ol.",
+      "Sevdiklerinle vakit geçir.",
+      "Yaratıcılığın ön planda olacak."
+    ];
+    document.getElementById('dailyComment').innerText = comments[Math.floor(Math.random() * comments.length)];
+  </script>
+</body>
+</html>
